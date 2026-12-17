@@ -2,7 +2,7 @@ name: Weather & News Agent Automation
 
 on:
   schedule:
-    - cron: "2-59/5 * * * *"
+    - cron: "0 8 * * *"
   workflow_dispatch:
 
 permissions:
@@ -15,7 +15,6 @@ concurrency:
 jobs:
   run-agent:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
 
     steps:
       - name: Check out repository
