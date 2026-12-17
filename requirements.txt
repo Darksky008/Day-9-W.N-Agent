@@ -1,0 +1,2 @@
+# Weather & News Agent uses Python standard library modules only (Python 3.8+).
+# No third-party packages are required.
